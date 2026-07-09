@@ -10,8 +10,9 @@
 <meta property="og:title" content="Iman Hosseini — Data Scientist & ML Engineer">
 <meta property="og:description" content="Turning raw data into production-ready models. Computer Vision | Deep Learning | Wearable Sensing.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://imanhosseini.github.io/">
-<link rel="canonical" href="https://imanhosseini.github.io/">
+<meta property="og:image" content="https://i-man-h.github.io/photo.jpg">
+<meta property="og:url" content="https://i-man-h.github.io/">
+<link rel="canonical" href="https://i-man-h.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
@@ -21,10 +22,11 @@
   "@type": "Person",
   "name": "Iman Hosseini",
   "jobTitle": "Data Scientist & Machine Learning Engineer",
+  "image": "https://i-man-h.github.io/photo.jpg",
   "email": "mailto:imanh7294@gmail.com",
   "telephone": "+61491099174",
-  "url": "https://imanhosseini.github.io/",
-  "sameAs": ["https://www.linkedin.com/in/i-manhosseini"],
+  "url": "https://i-man-h.github.io/",
+  "sameAs": ["https://www.linkedin.com/in/i-manhosseini", "https://github.com/I-Man-H"],
   "address": {"@type": "PostalAddress", "addressLocality": "Sydney", "addressRegion": "NSW", "addressCountry": "Australia"},
   "alumniOf": [
     {"@type": "CollegeOrUniversity", "name": "The Australian National University"},
@@ -72,7 +74,7 @@
 </header>
 
 <!-- About -->
-<section class="alt" id="about">
+<section id="about">
   <div class="container">
     <div class="section-head reveal">
       <p class="eyebrow">About Me</p>
@@ -80,17 +82,56 @@
       <p>My work sits at the intersection of Machine Learning, Computer Vision, NLP and applied data science. I've also taken that expertise into the classroom as a university lecturer — because explaining complex models forces clarity of thought.</p>
     </div>
     <div class="about-flex reveal">
-      <img class="avatar" src="photo.jpg" alt="Iman Hosseini" style="object-fit:cover;">
+      <img class="avatar" src="photo.jpg" alt="Iman Hosseini" style="object-fit:cover;" onerror="this.outerHTML='&lt;div class=&quot;avatar&quot;&gt;IH&lt;/div&gt;'">
       <div>
         <h3>Hi! I'm Iman Hosseini — Data Scientist &amp; ML Engineer from Sydney, Australia</h3>
         <p style="color:var(--muted); max-width:640px;">Currently a Data Scientist at the University of Canberra working on wearable-sensor ML for healthy ageing, with 6+ years of teaching at the Australian National University. Open to Data Scientist, ML Engineer, AI Engineer and Data Analyst roles.</p>
         <div class="socials">
           <a href="https://www.linkedin.com/in/i-manhosseini" target="_blank" rel="noopener">🔗 LinkedIn</a>
+          <a href="https://github.com/I-Man-H" target="_blank" rel="noopener">💻 GitHub</a>
           <a href="mailto:imanh7294@gmail.com">✉️ Email</a>
           <a href="publications.html">📄 Publications</a>
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- Job & Education timeline -->
+<section class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Experts In Field</p>
+      <h2>My Job &amp; <strong>Education</strong></h2>
+    </div>
+    <div class="timeline">
+      <div class="t-item reveal">
+        <p class="t-date">2022 — Present</p>
+        <h3>Data Scientist</h3>
+        <p class="t-org">University of Canberra · Biosensing &amp; Intelligent Systems</p>
+      </div>
+      <div class="t-item reveal">
+        <p class="t-date">2019 — 2025</p>
+        <h3>Sessional Academic</h3>
+        <p class="t-org">The Australian National University &amp; University of Canberra</p>
+      </div>
+      <div class="t-item reveal">
+        <p class="t-date">Postgraduate Research</p>
+        <h3>Master of Philosophy (MPhil)</h3>
+        <p class="t-org">The Australian National University</p>
+      </div>
+      <div class="t-item reveal">
+        <p class="t-date">2018 — 2020</p>
+        <h3>Master of Engineering — Digital Systems &amp; Telecommunications</h3>
+        <p class="t-org">The Australian National University</p>
+      </div>
+      <div class="t-item reveal" style="padding-bottom:0;">
+        <p class="t-date">2012 — 2016</p>
+        <h3>Bachelor of Engineering — Electrical &amp; Electronics</h3>
+        <p class="t-org">Shahid Chamran University of Ahvaz</p>
+      </div>
+    </div>
+    <p style="margin-top:28px;"><a href="experience.html">Full experience →</a> &nbsp;·&nbsp; <a href="education.html">Full education →</a></p>
   </div>
 </section>
 
@@ -122,7 +163,7 @@
 </section>
 
 <!-- Projects grid -->
-<section class="alt">
+<section>
   <div class="container">
     <div class="section-head reveal">
       <p class="eyebrow">My Projects</p>
@@ -159,12 +200,28 @@
         <h3>End-to-End ML Pipelines</h3>
         <span>Ingestion → Training → Deployment</span>
       </a>
+      <a class="tile t-red reveal" href="projects.html#rag-pipeline">
+        <span class="t-icon">🤖</span>
+        <h3>RAG Pipeline Demo</h3>
+        <span>LangChain · ChromaDB · FastAPI</span>
+      </a>
+      <a class="tile t-teal reveal" href="projects.html#sql-analytics">
+        <span class="t-icon">🗄️</span>
+        <h3>SQL Analytics Case Studies</h3>
+        <span>DuckDB · Cohorts · Hypothesis Testing</span>
+      </a>
+      <a class="tile t-yellow reveal" href="projects.html#invoice-generator">
+        <span class="t-icon">🧾</span>
+        <h3>Invoice Generator App</h3>
+        <span>Python Desktop · PDF · Excel</span>
+      </a>
     </div>
+    <p style="margin-top:24px;"><a href="https://github.com/I-Man-H" target="_blank" rel="noopener">See all my code on GitHub →</a></p>
   </div>
 </section>
 
 <!-- Collaboration -->
-<section id="collab">
+<section class="alt" id="collab">
   <div class="container">
     <div class="section-head reveal">
       <p class="eyebrow">Let's Collaborate</p>
@@ -207,7 +264,7 @@
 </section>
 
 <!-- CTA -->
-<section class="alt" style="padding-top:0;">
+<section style="padding-top:0;">
   <div class="container">
     <div class="cta-band reveal">
       <div>
