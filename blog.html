@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Iman Hosseini | Notes on ML, Sensors & Teaching</title>
+<meta name="description" content="Blog by Iman Hosseini on machine learning, wearable sensors, data pipelines and teaching ML.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html"><span class="logo-mark">I</span>Iman Hosseini</a>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact Me</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="container">
+    <p class="eyebrow">Writing</p>
+    <h1>The <strong style="color:var(--accent);">Blog</strong></h1>
+    <p>Notes on machine learning, sensor data and what teaching taught me about engineering.</p>
+  </div>
+</header>
+
+<section style="padding-top:30px;">
+  <div class="container">
+
+    <article class="post reveal" id="post-1">
+      <p class="eyebrow">Machine Learning · Healthcare</p>
+      <h2>Wearable Sensors + Machine Learning: How a Single IMU Can Assess Mobility in Older Adults</h2>
+      <p class="meta">By Iman Hosseini · 6 min read</p>
+      <p>Mobility decline is one of the strongest predictors of loss of independence in older adults — yet assessing it usually requires a clinic visit, specialised equipment and trained staff. Over the past few years, my research has focused on a simpler question: how much of that assessment can a single, inexpensive wearable sensor do?</p>
+      <h4>Why a single IMU matters</h4>
+      <p>An inertial measurement unit (IMU) combines an accelerometer and gyroscope in a package smaller than a coin. Most research systems use several of them, strapped across the body — accurate, but impractical outside the lab. If a single sensor can capture enough signal, screening becomes something you can do in a GP clinic, a pharmacy, or at home.</p>
+      <h4>From raw signal to clinical insight</h4>
+      <p>The pipeline looks deceptively simple: record a standard clinical movement like the five-time sit-to-stand test, extract features that describe how the movement was performed — its speed, smoothness, symmetry and variability — and train models to map those features onto clinical assessments of locomotive syndrome or fall risk.</p>
+      <p>The hard part is everything around the model. Sensor data from real older adults is messy: pauses mid-test, sensors shifting, movements that don't match the protocol. Robust preprocessing and honest validation matter far more than exotic architectures.</p>
+      <h4>What we found</h4>
+      <p>Across our published studies, single-IMU models achieved assessments comparable to standard clinical scoring — suggesting a future where mobility screening is cheap, objective and available anywhere. The models aren't replacing clinicians; they're extending their reach.</p>
+    </article>
+
+    <article class="post reveal" id="post-2">
+      <p class="eyebrow">Engineering · Data Pipelines</p>
+      <h2>From Messy Sensor Data to Reproducible Models: A Practical Pipeline</h2>
+      <p class="meta">By Iman Hosseini · 5 min read</p>
+      <p>Every ML tutorial starts with a clean CSV. Every real project starts with a folder of mislabelled recordings, missing timestamps and three different file formats. Here's the pipeline structure that has saved me the most time across four research projects.</p>
+      <h4>1. Ingest once, validate immediately</h4>
+      <p>Raw data goes into an immutable "landing zone" and never gets edited by hand. An automated validation step checks sampling rates, durations and label consistency the moment data arrives — catching collection errors while you can still re-record, not three months later.</p>
+      <h4>2. Make preprocessing a versioned artifact</h4>
+      <p>Filtering, segmentation and feature extraction live in version-controlled code, not notebook cells. Each processed dataset records exactly which code version produced it. When a reviewer asks "what changed between these results?", the answer is a git diff, not archaeology.</p>
+      <h4>3. Separate exploration from evaluation</h4>
+      <p>Notebooks are for exploring; scripts are for results. Any number that might end up in a paper or a stakeholder report comes from a scripted, seeded, reproducible run. This one rule has prevented more embarrassment than any model improvement.</p>
+      <h4>The payoff</h4>
+      <p>These workflows cut manual processing time dramatically — but the real value is trust. When your pipeline is reproducible, every result you present is defensible. That's what makes models production-ready rather than just technically impressive.</p>
+    </article>
+
+    <article class="post reveal" id="post-3">
+      <p class="eyebrow">Teaching · Career</p>
+      <h2>What Six Years of Teaching Taught Me About Being a Better ML Engineer</h2>
+      <p class="meta">By Iman Hosseini · 4 min read</p>
+      <p>I've spent six years tutoring signal processing, electronics and systems engineering at ANU while working as a data scientist. People sometimes treat teaching as a detour from "real" engineering work. I think it's the opposite — teaching is the best engineering training I've had.</p>
+      <h4>Explaining forces understanding</h4>
+      <p>You can use a Kalman filter without understanding it. You cannot teach one that way. Standing in front of thirty students who will ask "but why?" until the answer is real exposes every gap in your own mental model. That habit transfers directly to ML work: if I can't explain why a model behaves the way it does, I don't ship it.</p>
+      <h4>Your stakeholders are students</h4>
+      <p>Presenting model results to clinicians and research leads is the same skill as teaching: meet people where they are, strip jargon, and build from what they already know. The data scientist who can explain a confusion matrix to a physiotherapist is worth more than one who can only explain it to other data scientists.</p>
+      <h4>Marking teaches you to debug</h4>
+      <p>Grading hundreds of assignments trains you to spot the exact line where reasoning went wrong — fast. It's the same muscle as reviewing code or diagnosing a training run that won't converge.</p>
+      <p>If you get the chance to teach — a workshop, a lunch-and-learn, a tutorial — take it. Your engineering will thank you.</p>
+    </article>
+
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <h2>Want to discuss any of these topics?</h2>
+        <p>I'm always up for a conversation about ML, sensors or teaching.</p>
+      </div>
+      <a class="btn" href="contact.html">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">I</span>Iman Hosseini</a>
+      <ul class="foot-links">
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <p class="copy">© 2026 Iman Hosseini · Data Scientist &amp; ML Engineer · Sydney, Australia · <a href="https://www.linkedin.com/in/i-manhosseini">LinkedIn</a></p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
