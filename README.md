@@ -1,6 +1,6 @@
 # Iman Hosseini — Portfolio Website
 
-Personal portfolio: https://imanhosseini.github.io
+Personal portfolio: https://i-man-h.github.io
 
 ## Deploy to GitHub Pages (5 minutes)
 
