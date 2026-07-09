@@ -8,7 +8,7 @@
   --line: #e8ecf3;
   --text: #1b2a4a;
   --muted: #64708a;
-  --accent: #13730b;
+  --accent: #45b864;
   --accent-soft: rgba(69, 184, 100, 0.1);
   --yellow: #f4c150;
   --purple: #8b5cf6;
@@ -157,8 +157,11 @@ section { padding: 76px 0; }
 }
 .about-flex h3 { font-family: var(--serif); font-size: 1.35rem; margin-bottom: 6px; color: var(--navy); }
 .socials { display: flex; gap: 20px; margin-top: 14px; flex-wrap: wrap; }
-.socials a { color: var(--muted); font-size: 0.9rem; font-weight: 500; transition: 0.2s; }
+.socials a { color: var(--muted); font-size: 0.9rem; font-weight: 500; transition: 0.2s; display: inline-flex; align-items: center; gap: 7px; }
 .socials a:hover { color: var(--accent); }
+.s-icon { width: 17px; height: 17px; fill: currentColor; flex-shrink: 0; }
+.s-linkedin { color: #0a66c2; }
+.icon-dot .s-icon { width: 20px; height: 20px; fill: #fff; }
 
 /* ---------- Timeline ---------- */
 .timeline { position: relative; margin-top: 10px; }
