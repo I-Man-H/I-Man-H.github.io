@@ -8,8 +8,8 @@
   --line: #e8ecf3;
   --text: #1b2a4a;
   --muted: #64708a;
-  --accent: #f0545e;
-  --accent-soft: rgba(240, 84, 94, 0.1);
+  --accent: #45b864;
+  --accent-soft: rgba(69, 184, 100, 0.1);
   --yellow: #f4c150;
   --purple: #8b5cf6;
   --teal: #2dd4bf;
@@ -61,7 +61,7 @@ a { color: var(--accent); text-decoration: none; }
 .nav-cta {
   background: var(--accent); color: #fff !important; padding: 8px 18px !important;
   border-radius: 8px; border: none !important; font-weight: 600;
-  box-shadow: 0 8px 20px rgba(240, 84, 94, 0.3);
+  box-shadow: 0 8px 20px rgba(69, 184, 100, 0.3);
 }
 .nav-cta:hover { filter: brightness(1.08); }
 .burger { display: none; background: none; border: 0; cursor: pointer; padding: 8px; }
@@ -72,7 +72,7 @@ a { color: var(--accent); text-decoration: none; }
 .hero::after {
   content: ""; position: absolute; right: -160px; top: -160px;
   width: 420px; height: 420px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(240,84,94,0.1), transparent 70%);
+  background: radial-gradient(circle, rgba(69,184,100,0.1), transparent 70%);
 }
 .eyebrow {
   color: var(--accent); font-weight: 600; letter-spacing: 0.06em;
@@ -87,7 +87,7 @@ a { color: var(--accent); text-decoration: none; }
 .btn {
   display: inline-block; background: var(--accent); color: #fff; font-weight: 600;
   padding: 13px 30px; border-radius: 8px; font-size: 0.95rem;
-  box-shadow: 0 10px 25px rgba(240, 84, 94, 0.3); transition: 0.2s; border: 0; cursor: pointer;
+  box-shadow: 0 10px 25px rgba(69, 184, 100, 0.3); transition: 0.2s; border: 0; cursor: pointer;
 }
 .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
 .btn.ghost { background: transparent; border: 1.5px solid #d5dbe7; box-shadow: none; color: var(--navy); margin-left: 12px; }
@@ -221,7 +221,7 @@ form input:focus, form textarea:focus, form select:focus { outline: none; border
 
 /* ---------- CTA band ---------- */
 .cta-band {
-  background: linear-gradient(120deg, rgba(240,84,94,0.08), rgba(139,92,246,0.08));
+  background: linear-gradient(120deg, rgba(69,184,100,0.08), rgba(139,92,246,0.08));
   border: 1px solid var(--line); border-radius: var(--radius);
   padding: 46px 40px; display: flex; justify-content: space-between;
   align-items: center; gap: 26px; flex-wrap: wrap;
